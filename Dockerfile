@@ -37,13 +37,14 @@ RUN curl -sS https://getcomposer.org/installer | php \
 
 
 WORKDIR $INSTALL_DIR
-
+// *.bash.sh
 COPY bash-sh/install.bash.sh /install.bash.sh
+COPY bash-sh/install-add-on.bash.sh /install-add-on.bash.sh
+
 RUN chmod +x /install.bash.sh \
-    && ln -s /install.bash.sh /usr/local/bin/install-demo
-
-
-
+    && ln -s /install.bash.sh /usr/local/bin/install-demo \
+    && chmod +x /install-add-on.bash.sh \
+    && ln -s /install-add-on.bash.sh /usr/local/bin/install-add-on
 
 VOLUME $INSTALL_DIR
 

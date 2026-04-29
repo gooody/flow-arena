@@ -11,7 +11,7 @@ find . -type f -exec chmod 664 {} \;
 find . -type d -exec chmod 755 {} \;
 chown -R www-data:www-data ./vendor
 chown -R www-data:www-data ./storage
-#chmod 766 artisan
+chmod 766 artisan
 
 php artisan key:generate
 php artisan migrate --force
