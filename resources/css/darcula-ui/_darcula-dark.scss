@@ -1,0 +1,65 @@
+@import "core/variables";
+@import "core/tokens";
+@import "core/functions";
+@import "core/mixins";
+@import "themes/dark";
+
+@import "bootstrap/scss/bootstrap";
+@import "layout/general";
+@import "layout/sidebar";
+@import "layout/toolbar";
+@import "layout/statusbar";
+@import "layout/split";
+@import "layout/footer";
+@import "components/_avatar";
+@import "components/_alert";
+@import "components/_filetree";
+@import "components/_focus";
+@import "components/_scrollbar";
+@import "components/_buttons";
+@import "components/_tabs";
+@import "components/_backgrounds";
+@import "components/_badge";
+@import "components/_breadcrumb";
+@import "components/_buttons";
+@import "components/_card";
+@import "components/_dropdown";
+@import "components/_forms";
+@import "components/_pagination";
+@import "components/_progress";
+//@import "components/_reboot";
+@import "components/_table";
+@import "components/_widgets";
+//@import "components/_print";
+//@import "components/_preloader";
+
+
+//
+//
+//:root[data-bs-theme="darcula-dark"] {
+//  --ide-table-bg-state: #{mix($surface-2, $bs-primary, 8%)};
+//}
+//
+//[data-bs-theme="darcula-dark"],
+//[data-bs-theme="darcula-dark"] .ide-dashboard {
+//
+//  /* TABLE */
+//  --ide-table-color: #C9D1D9 !important;
+//  --ide-table-color-type: #C9D1D9 !important;
+//  --ide-table-color-state: #E6EDF3 !important;
+//
+//  --ide-table-bg: #313335 !important;
+//  --ide-table-accent-bg: #3C3F41 !important;
+//
+//  /* PAGINATION */
+//  --ide-pagination-color: #C9D1D9 !important;
+//  --ide-pagination-bg: #313335 !important;
+//  --ide-pagination-border-color: #3C3F41 !important;
+//
+//  --ide-pagination-hover-color: #FFFFFF !important;
+//  --ide-pagination-hover-bg: #3C3F41 !important;
+//
+//  --ide-pagination-active-color: #FFFFFF !important;
+//  --ide-pagination-active-bg: #8e6daf !important;
+//}
+//

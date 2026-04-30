@@ -1,0 +1,11 @@
+{
+    "name": "UserGroups",
+    "alias": "usergroups",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\UserGroups\\Providers\\UserGroupsServiceProvider"
+    ],
+    "files": []
+}

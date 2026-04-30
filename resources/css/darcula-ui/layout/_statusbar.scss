@@ -1,0 +1,15 @@
+.ide-statusbar {
+  height: $statusbar-height;
+  background: $surface-1;
+  border-top: 1px solid $border-color;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  font-size: 12px;
+  justify-content: space-between;
+
+  .status-item {
+    opacity: .8;
+  }
+}
+

@@ -1,0 +1,33 @@
+.ide-filetree {
+  font-size: 14px;
+
+  ul {
+    list-style: none;
+    padding-left: 18px;
+  }
+
+  li {
+    padding: 4px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+
+    &:hover {
+      background: var(--surface-2);
+    }
+
+    &.active {
+      background: var(--bs-primary);
+      color: #fff;
+    }
+  }
+
+  .folder::before {
+    content: "▸";
+    margin-right: 6px;
+    opacity: .6;
+  }
+
+  .open > .folder::before {
+    content: "▾";
+  }
+}

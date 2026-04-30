@@ -1,0 +1,37 @@
+.card {
+  background: $surface-1;
+  border: 1px solid $border-color;
+  border-radius: $radius-md;
+}
+
+.ide-card {
+  background: var(--ide-surface-1);
+  border: 1px solid var(--ide-border-color);
+  border-radius: 6px;
+  box-shadow: none;
+
+  .card-header {
+    background: var(--ide-surface-2);
+    border-bottom: 1px solid var(--ide-border-color);
+    padding: 0.75rem 1rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  h5, .card-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ide-heading-color);
+  }
+}
+
+.ide-card-actions {
+  display: flex;
+  gap: 0.5rem;
+}

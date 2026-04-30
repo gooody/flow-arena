@@ -1,0 +1,192 @@
+.ide-sidebar {
+  width: $sidebar-width;
+  height: 100vh; // calc(100vh - 40px );
+  background: $surface-1;
+  border-right: 1px solid $border-color;
+  position: fixed;
+  z-index: $z-sidebar;
+
+  .sidebar-item {
+    cursor: pointer;
+//    @include transition-base;
+  }
+
+  .logo {
+    border-bottom: 1px solid var(--ide-sidebar-guide-line);
+    padding-bottom: 1rem;
+
+    img {
+      margin: 0 auto;
+      height: calc(60px - 1rem);
+    }
+  }
+}
+
+
+.sidebar {
+  width: $sidebar-width;
+  //background: var(--ide-sidebar-bg);
+  color: var(--ide-sidebar-color);
+  font-size: 14px;
+  user-select: none;
+  padding: 0.5rem 0;
+
+  .sidebar-menu {
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+
+    &.level-0.active > .sidebar-item.active > a {
+      background: $bs-primary;
+      color: #fff;
+    }
+      .sidebar-item-title
+      {
+          [data-icon] {
+              margin-left: 1rem;
+              margin-right: 1rem;
+              font-size: 18px;      
+          }
+      }    
+  }
+
+  .sidebar-item {
+    position: relative;
+
+    > a {
+      display: flex;
+      align-items: center;
+      padding: 14px 28px;
+      color: var(--ide-sidebar-color);
+      text-decoration: none;
+      //transition: background 0.15s ease, color 0.15s ease;
+      transition: background 0.45s ease;
+
+      &:hover {
+        //background: var(--ide-sidebar-hover-bg);
+        background: $surface-2;
+      }
+    }
+
+    > li {
+      ul {
+        a {
+          background: #aaa;
+        }
+      }
+    }
+
+
+    &.active > a {
+      font-weight: 500;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 4px;
+        bottom: 4px;
+        width: 3px;
+        border-radius: 3px;
+        background: var(--bs-primary);
+      }
+    }
+  }
+
+  /* ---------- LEVELS ---------- */
+
+  //.sidebar-menu[class*="level-"] {
+  .sidebar-menu[class*="level-1"],
+  .sidebar-menu[class*="level-2"],
+  .sidebar-menu[class*="level-3"] {
+    //margin-left: 12px;
+    //padding-left: 12px;
+    border-left: 1px solid var(--ide-sidebar-guide-line);
+  }
+
+//  /* deeper indentation */
+//  .level-1 { margin-left: 8px; }
+//  .level-2 { margin-left: 16px; }
+//  .level-3 { margin-left: 24px; }
+//  .level-4 { margin-left: 32px; }
+
+  /* small typography tweak for deep levels */
+  .level-2 > .sidebar-item > a,
+  .level-3 > .sidebar-item > a {
+    font-size: 13px;
+    opacity: 0.95;
+  }
+
+  /* optional expand arrow */
+  .has-children > a::after {
+    content: "▸";
+    font-size: 11px;
+    margin-left: auto;
+    opacity: 0.6;
+    transition: transform 0.2s ease;
+  }
+
+  .has-children.active > a::after {
+    transform: rotate(90deg);
+  }
+
+//active
+
+  .sidebar-item {
+    .sidebar-menu {
+      display: none;
+
+      &.active {
+        display: block;
+      }
+
+      a {
+        width: 100%;
+        display: block;
+        align-items: center;
+        color: var(--ide-sidebar-color);
+        text-decoration: none;
+        transition: background 0.15s ease, color 0.15s ease;
+        padding: 0;
+        
+        &:hover {
+          background:  #FFFFFF15;
+        }   
+      }
+
+      &.level-1 {
+        background: #FFFFFF10;
+        > .sidebar-item > a .sidebar-item-title {
+          margin-left: 25px;
+          padding: 12px 0 12px 12px;
+          border-left: 8px solid #FFFFFF10;
+          transition: border-left 0.45s ease;
+        }
+      }
+      &.level-2 {
+        background: #FFFFFF08;
+        > .sidebar-item > a .sidebar-item-title {
+          margin-left: 33px;
+          padding: 12px 0 12px 14px;
+          border-left: 6px solid #FFFFFF10;
+          transition: border-left 0.45s ease;
+        }
+      }
+      &.level-3 {
+        background: #FFFFFF05;
+        > .sidebar-item > a .sidebar-item-title {
+          margin-left: 39px;
+          padding: 12px 0 12px 16px;
+          border-left: 4px solid #FFFFFF10;
+          transition: border-left 0.45s ease;
+        }
+      }
+
+       &.level-1, &.level-2, &.level-3 {
+          > .sidebar-item.active > a .sidebar-item-title {
+            border-color: $bs-primary;
+          }
+       }
+    }
+  }
+}

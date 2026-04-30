@@ -1,0 +1,31 @@
+// Primary 50–900 scale
+$primary-50:  #f5f0fa;
+$primary-100: #e6d9f2;
+$primary-200: #d2b8e6;
+$primary-300: #bd96d9;
+$primary-400: #a978c8;
+$primary-500: #8e6daf;
+$primary-600: #7a5a9a;
+$primary-700: #654884;
+$primary-800: #51366e;
+$primary-900: #3d2558;
+
+// Semantic
+$success-500: #5F8750;
+$info-500:    #5F8FBF;
+$warning-500: #D9A441;
+$danger-500:  #B85C38;
+
+$semantic-map: (
+  "primary": $primary-500,
+  "success": $success-500,
+  "info": $info-500,
+  "warning": $warning-500,
+  "danger": $danger-500
+);
+
+$dark-table-color: #C9D1D9;
+$dark-table-color-hover: #E6EDF3;
+
+$dark-pagination-color: #C9D1D9;
+$dark-pagination-hover-color: #FFFFFF;

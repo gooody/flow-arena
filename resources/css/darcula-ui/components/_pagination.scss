@@ -1,0 +1,21 @@
+.pagination {
+  --bs-pagination-bg: #{$surface-1};
+  --bs-pagination-border-color: #{$border-color};
+  --bs-pagination-color: #{$body-color};
+  --bs-pagination-hover-bg: #{$surface-2};
+  --bs-pagination-hover-color: #{$body-color};
+  --bs-pagination-active-bg: #{$bs-primary};
+  --bs-pagination-active-border-color: #{$bs-primary};
+  --bs-pagination-active-color: #fff;
+}
+
+.page-link {
+  background: var(--bs-pagination-bg);
+  color: var(--bs-pagination-color);
+  border-color: var(--bs-pagination-border-color);
+
+  &:hover {
+    background: var(--bs-pagination-hover-bg);
+    color: var(--bs-pagination-hover-color);
+  }
+}

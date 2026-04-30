@@ -1,0 +1,94 @@
+.form-control {
+  background: $surface-1;
+  border: 1px solid $border-color;
+  color: $body-color;
+
+  &:focus {
+    @include focus-glow($bs-primary);
+  }
+
+}
+
+/* ===== AUTOFILL FIX ===== */
+
+//input:-webkit-autofill,
+//input:-webkit-autofill:hover,
+//input:-webkit-autofill:focus,
+//textarea:-webkit-autofill,
+//select:-webkit-autofill {
+//
+//  -webkit-text-fill-color: var(--ide-input-color) !important;
+//
+//  transition: background-color 9999s ease-in-out 0s;
+//
+//  box-shadow: 0 0 0 1000px var(--ide-input-bg) inset !important;
+//  color: var(--ide-body-color) !important;
+//  border: var(--ide-border-width) solid var(--ide-border-color);
+//}
+
+
+//input:-webkit-autofill,
+//input:-webkit-autofill:hover,
+//input:-webkit-autofill:focus,
+//textarea:-webkit-autofill,
+//select:-webkit-autofill {
+//
+//  -webkit-text-fill-color: var(--ide-input-color) !important;
+//  caret-color: var(--ide-input-color);
+//
+//  box-shadow: 0 0 0 1000px var(--ide-input-bg) inset !important;
+//
+//  border-color: var(--ide-input-border-color) !important;
+//
+//  transition: background-color 9999s ease-in-out 0s;
+//}
+
+
+
+/* =========================
+   BASE DISABLED
+========================= */
+
+input:disabled,
+textarea:disabled,
+select:disabled,
+.form-control:disabled {
+
+  background-color: var(--ide-input-disabled-bg) !important;
+  color: var(--ide-input-disabled-color);
+  border-color: var(--ide-input-disabled-border);
+  cursor: not-allowed;
+  opacity: 1; /* прибираємо bootstrap fade */
+}
+
+
+/* =========================
+   AUTOFILL
+========================= */
+
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+
+  -webkit-text-fill-color: var(--ide-input-color) !important;
+  caret-color: var(--ide-input-color);
+
+  box-shadow: 0 0 0 1000px var(--ide-input-bg) inset !important;
+}
+
+
+/* =========================
+   DISABLED + AUTOFILL
+========================= */
+
+input:disabled:-webkit-autofill,
+textarea:disabled:-webkit-autofill {
+
+  -webkit-text-fill-color: var(--ide-input-disabled-color) !important;
+
+  box-shadow: 0 0 0 1000px var(--ide-input-disabled-bg) inset !important;
+
+  border-color: var(--ide-input-disabled-border) !important;
+
+  cursor: not-allowed;
+}

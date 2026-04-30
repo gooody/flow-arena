@@ -1,0 +1,11 @@
+@function state-hover($color) {
+  @return mix(black, $color, 10%);
+}
+
+@function state-active($color) {
+  @return mix(black, $color, 18%);
+}
+
+@function alpha($color, $value) {
+  @return rgba($color, $value);
+}

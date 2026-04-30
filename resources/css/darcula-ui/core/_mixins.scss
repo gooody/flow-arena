@@ -1,0 +1,16 @@
+@mixin transition-base {
+  transition: all $transition-base;
+}
+
+@mixin focus-glow($color) {
+  outline: none;
+  box-shadow:
+    0 0 0 1px $color,
+    0 0 6px rgba($color, .6),
+    0 0 14px rgba($color, .4);
+}
+
+@mixin surface($bg, $border) {
+  background: $bg;
+  border: 1px solid $border;
+}

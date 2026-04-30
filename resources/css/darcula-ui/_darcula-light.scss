@@ -1,0 +1,42 @@
+
+
+
+@import "core/variables";
+@import "core/tokens";
+@import "core/functions";
+@import "core/mixins";
+@import "themes/light";
+
+@import "bootstrap/scss/bootstrap";
+
+@import "layout/general";
+@import "layout/sidebar";
+@import "layout/toolbar";
+@import "layout/statusbar";
+@import "layout/split";
+@import "layout/footer";
+
+@import "components/_avatar";
+@import "components/_alert";
+@import "components/_filetree";
+@import "components/_focus";
+@import "components/_scrollbar";
+@import "components/_buttons";
+@import "components/_tabs";
+@import "components/_backgrounds";
+@import "components/_badge";
+@import "components/_breadcrumb";
+@import "components/_buttons";
+@import "components/_card";
+@import "components/_dropdown";
+@import "components/_forms";
+@import "components/_pagination";
+@import "components/_progress";
+//@import "components/_reboot";
+@import "components/_table";
+@import "components/_widgets";
+//@import "components/_print";
+// @import "components/_preloader";
+
+
+

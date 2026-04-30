@@ -1,0 +1,11 @@
+{
+    "name": "AppUtils",
+    "alias": "apputils",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\AppUtils\\Providers\\AppUtilsServiceProvider"
+    ],
+    "files": []
+}

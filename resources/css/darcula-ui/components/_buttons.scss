@@ -1,0 +1,27 @@
+@each $name, $color in $semantic-map {
+
+  .btn-#{$name} {
+    background: $color;
+    border: 1px solid $color;
+    color: #fff;
+
+    &:hover {
+      background: state-hover($color);
+    }
+
+    &:active {
+      background: state-active($color);
+    }
+  }
+
+  .btn-outline-#{$name} {
+    border: 1px solid $color;
+    color: $color;
+    background: transparent;
+
+    &:hover {
+      background: $color;
+      color: #fff;
+    }
+  }
+}

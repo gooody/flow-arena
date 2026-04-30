@@ -1,0 +1,44 @@
+$body-bg: #F4F4F4;
+$body-color: #2B2B2B;
+
+$surface-1: #FFFFFF;
+$surface-2: #FAFAFA;
+$border-color: #E0E0E0;
+
+$bs-primary: $primary-500;
+$bs-success: $success-500;
+$bs-info: $info-500;
+$bs-warning: $warning-500;
+$bs-danger: $danger-500;
+
+
+:root[data-bs-theme="darcula-light"] {
+  --ide-input-bg: #FFFFFF;
+  --ide-input-color: #1F2328;
+  --ide-input-border-color: #D0D7DE;
+
+  --ide-alert-bg: #FFFFFF;
+  --ide-alert-border: #E0E0E0;
+  --ide-alert-color: #1F2328;
+  --ide-alert-close-filter: none;
+
+}
+:root[data-bs-theme="darcula-light"] {
+  --ide-surface-1: #FFFFFF;
+  --ide-surface-2: #F5F7FA;
+  --ide-border-color: #DCE3EB;
+  --ide-heading-color: #1F2328;
+
+  --ide-tabs-color: #57606A;
+  --ide-tabs-bg: transparent;
+  --ide-tabs-border: #D0D7DE;
+
+  --ide-tabs-hover-color: #1F2328;
+  --ide-tabs-hover-bg: #F6F8FA;
+
+  --ide-tabs-active-color: #1F2328;
+  --ide-tabs-active-bg: #FFFFFF;
+  --ide-tabs-active-border: #D0D7DE;
+
+  --ide-tabs-content-bg: #FFFFFF;  
+}

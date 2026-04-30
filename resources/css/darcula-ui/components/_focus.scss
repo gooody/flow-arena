@@ -1,0 +1,11 @@
+@mixin ide-focus($color) {
+  outline: none;
+  box-shadow:
+    0 0 0 1px $color,
+    0 0 6px rgba($color, .6),
+    0 0 12px rgba($color, .4);
+}
+
+:focus-visible {
+  @include ide-focus(var(--bs-primary));
+}

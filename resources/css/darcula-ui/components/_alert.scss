@@ -1,0 +1,80 @@
+
+
+
+.alert {
+  --bs-alert-bg: var(--ide-alert-bg);
+  --bs-alert-border-color: var(--ide-alert-border);
+  --bs-alert-color: var(--ide-alert-color);
+
+  background-color: var(--bs-alert-bg);
+  border-color: var(--bs-alert-border-color);
+  color: var(--bs-alert-color);
+}
+
+
+
+
+
+
+
+/* ========================================
+   ALERT (IDE STYLE)
+======================================== */
+
+.alert {
+
+  position: relative;
+  border: 1px solid var(--ide-alert-border);
+  background: var(--ide-alert-bg);
+  color: var(--ide-alert-color);
+
+  padding: 10px 14px 10px 16px;
+  border-radius: 6px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 14px;
+
+  /* LEFT ACCENT BAR */
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    border-radius: 3px 0 0 3px;
+    background: var(--ide-alert-accent);
+  }
+
+  /* close button fix */
+  .btn-close {
+    margin-left: auto;
+    filter: var(--ide-alert-close-filter);
+  }
+}
+
+
+/* ========================================
+   SEMANTIC VARIANTS
+======================================== */
+
+//@each $name, $color in $semantic-map {
+//  .alert-#{$name} {
+//    --ide-alert-accent: #{$color};
+//  }
+//}
+
+//@each $name, $color in $semantic-map {
+//
+//  .alert-#{$name} {
+//
+////    --ide-alert-bg: #{rgba($color, 0.08)};
+//    --ide-alert-border: #{rgba($color, 0.25)};
+//    --ide-alert-color: #{mix($color, #ffffff, 20%)};
+//
+//  }
+//}
+

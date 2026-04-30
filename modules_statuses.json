@@ -1,0 +1,13 @@
+{
+    "Spa": true,
+    "Auth": true,
+    "Dashboard": true,
+    "Automations": true,
+    "AddOns": true,
+    "Logs": true,
+    "UserGroups": true,
+    "Users": true,
+    "Profile": true,
+    "WorkflowEngine": true,
+    "AppUtils": true
+}

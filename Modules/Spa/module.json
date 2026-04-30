@@ -1,0 +1,11 @@
+{
+    "name": "Spa",
+    "alias": "spa",
+    "description": "",
+    "keywords": [],
+    "priority": 1110,
+    "providers": [
+        "Modules\\Spa\\Providers\\SpaServiceProvider"
+    ],
+    "files": []
+}

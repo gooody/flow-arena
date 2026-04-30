@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+//@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+//@source '../../storage/framework/views/*.php';
+//@source '../**/*.blade.php';
+//@source '../**/*.js';
+//
+//@theme {
+//    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+//        'Segoe UI Symbol', 'Noto Color Emoji';
+//}
+
+
+
+//@import url('./assets/css/font-awesome.min.css');
+//@import url('./assets/css/themify-icons.css');
+//@import url('./assets/css/pe-icon-7-filled.css');
+//@import url('./assets/css/flag-icon.min.css');
+//@import url('./assets/css/cs-skin-elastic.css');
+//
+//@import "./assets/scss/_variables.scss";
+//@import "./assets/scss/style";
+
+
+
+@import './darcula-ui/darcula-dark';
+//@import './darcula-ui/darcula-light';
+
+@import 'bootstrap-vue-next/dist/bootstrap-vue-next.css';
+@import "bootstrap/scss/bootstrap.scss";
+@import 'vue-toast-notification/dist/theme-sugar.css';

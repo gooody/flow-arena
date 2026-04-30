@@ -1,0 +1,71 @@
+//:root[data-bs-theme] {
+  .nav-tabs {
+
+    --ide-tab-color: var(--ide-tabs-color);
+    --ide-tab-bg: var(--ide-tabs-bg);
+    --ide-tab-border: var(--ide-tabs-border);
+
+    --ide-tab-hover-color: var(--ide-tabs-hover-color);
+    --ide-tab-hover-bg: var(--ide-tabs-hover-bg);
+
+    --ide-tab-active-color: var(--ide-tabs-active-color);
+    --ide-tab-active-bg: var(--ide-tabs-active-bg);
+    --ide-tab-active-border: var(--ide-tabs-active-border);
+
+    
+
+    border-bottom: 1px solid var(--ide-tab-border);
+
+    .nav-link {
+
+      color: var(--ide-tab-color);
+      background: var(--ide-tab-bg);
+      border: 1px solid transparent;
+
+      padding: 6px 14px;
+      margin-bottom: -1px;
+
+      border-top-left-radius: 4px;
+      border-top-right-radius: 4px;
+
+      transition: background .15s ease, color .15s ease;
+
+      &:hover {
+        color: var(--ide-tab-hover-color);
+        background: var(--ide-tab-hover-bg);
+        border-color: var(--ide-tab-border);
+      }
+
+      &.active {
+        --ide-nav-tabs-link-active-color: var(--ide-tabs-active-color);
+
+        color: var(--ide-tab-active-color);
+        background: var(--ide-tab-active-bg);
+        border-color: var(--ide-tab-active-border);
+        border-bottom-color: transparent;
+        font-weight: 500;
+      }
+
+      &.disabled {
+        opacity: .5;
+        pointer-events: none;
+      }
+    }
+  }
+
+
+  /* ========================================
+    TAB CONTENT
+  ======================================== */
+
+  .tab-content {
+
+    border: 1px solid var(--ide-tabs-border);
+    border-top: none;
+
+    background: var(--ide-tabs-content-bg);
+
+    padding: 16px;
+
+  }
+//}

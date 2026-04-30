@@ -1,0 +1,16 @@
+.table {
+  --bs-table-bg: #{$surface-1};
+  --bs-table-border-color: #{$border-color};
+  --bs-table-color: #{$body-color};
+  --bs-table-striped-bg: #{$surface-2};
+  --bs-table-hover-bg: #{mix($surface-2, $bs-primary, 10%)};
+}
+
+.table thead {
+  --bs-table-color: #{$body-color};
+}
+
+.table th,
+.table td {
+  color: var(--bs-table-color);
+}

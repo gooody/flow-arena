@@ -1,0 +1,11 @@
+{
+    "name": "Automations",
+    "alias": "automations",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Automations\\Providers\\AutomationsServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,15 @@
+.ide-dashboard {
+  display: grid;
+  grid-template-columns: $sidebar-width 1fr;
+  grid-template-rows: $toolbar-height 1fr $statusbar-height;
+  grid-template-areas:
+    "sidebar toolbar"
+    "sidebar main"
+    "sidebar status";
+  height: 100vh;
+
+  .ide-sidebar { grid-area: sidebar; }
+  .ide-toolbar { grid-area: toolbar; }
+  .ide-main { grid-area: main; overflow: auto; }
+  .ide-statusbar { grid-area: status; }
+}

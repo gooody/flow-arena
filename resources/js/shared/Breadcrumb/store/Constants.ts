@@ -1,0 +1,11 @@
+
+
+/**  UI   */
+export const UI_GETTER_BREADCRUMBS = 'UI_GETTER_BREADCRUMBS';
+export const UI_MUTATION_SET_BREADCRUMBS = 'UI_MUTATION_SET_BREADCRUMBS';
+
+
+
+    
+
+    

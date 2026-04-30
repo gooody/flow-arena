@@ -1,0 +1,11 @@
+{
+    "name": "AddOns",
+    "alias": "addons",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\AddOns\\Providers\\AddOnsServiceProvider"
+    ],
+    "files": []
+}

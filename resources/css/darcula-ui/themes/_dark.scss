@@ -1,0 +1,61 @@
+
+$body-bg: #2B2B2B;
+$body-color: #C9D1D9; //#A9B7C6;
+
+$surface-1: #313335;
+$surface-2: #3C3F41;
+$border-color: #3C3F41;
+
+$bs-primary: $primary-400;
+$bs-success: $success-500;
+$bs-info: $info-500;
+$bs-warning: $warning-500;
+$bs-danger: $danger-500;
+
+
+
+:root {
+  --ide-input-bg: #313335;
+  --ide-input-color: #E6EDF3;
+  --ide-input-border-color: #3C3F41;
+  
+  --ide-surface-1: #2B2B2B;
+  --ide-surface-2: #313335;
+  --ide-border-color: #3C3F41;
+  --ide-heading-color: #E6EDF3;
+
+  --ide-tabs-color: #A9B7C6;
+  --ide-tabs-bg: transparent;
+  --ide-tabs-border: #3C3F41;
+  --ide-tabs-hover-color: #E6EDF3;
+  --ide-tabs-hover-bg: #3C3F41;
+  --ide-tabs-active-color: #FFFFFF;
+  --ide-tabs-active-bg: #313335;
+  --ide-tabs-active-border: #3C3F41;
+  --ide-tabs-content-bg: #313335;  
+
+  --ide-alert-bg: #313335;
+  --ide-alert-border: #3C3F41;
+  --ide-alert-color: #E6EDF3;
+  --ide-alert-close-filter: invert(1) opacity(.7);
+
+  
+  .pagination, .page-link {
+    --ide-pagination-color: #C9D1D9;
+    --ide-pagination-bg: #313335;
+    --ide-pagination-border-color: #3C3F41;
+    --ide-pagination-hover-color: #FFFFFF;
+    --ide-pagination-hover-bg: #3C3F41;
+    --ide-pagination-active-color: #FFFFFF;
+    --ide-pagination-active-bg: #8e6daf;
+  }
+
+
+  .table, .table > :not(caption) > * > * {
+    --ide-table-color: #C9D1D9;
+    --ide-table-color-type: #C9D1D9;
+    --ide-table-color-state: #E6EDF3;
+    --ide-table-bg: #313335;
+    --ide-table-accent-bg: #3C3F41;
+  }
+}
